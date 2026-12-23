@@ -1,0 +1,6 @@
+{
+  "name": "Utkarsh Portfolio",
+  "description": "Browser-based video studio that transforms blinking eyes videos into animated mathematical symbol typography art with real-time preview and WebCodecs video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
